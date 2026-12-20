@@ -159,6 +159,20 @@ ${form.details || "—"}
                     </p>
                   </div>
                 </a>
+                <a
+                  href={`mailto:${siteConfig.email}`}
+                  className="flex items-center gap-3 p-3 rounded-xl bg-white/10 hover:bg-white/20 transition-colors"
+                >
+                  <div className="w-9 h-9 rounded-full bg-blue-400 flex items-center justify-center text-white text-sm">
+                    ✉️
+                  </div>
+                  <div>
+                    <p className="text-white/60 text-xs">البريد الإلكتروني</p>
+                    <p className="text-white font-bold text-sm" dir="ltr">
+                      {siteConfig.email}
+                    </p>
+                  </div>
+                </a>
               </div>
             </div>
 

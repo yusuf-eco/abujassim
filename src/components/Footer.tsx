@@ -106,6 +106,15 @@ export default function Footer() {
                   <span dir="ltr">{siteConfig.phone}</span>
                 </a>
               </li>
+              <li>
+                <a
+                  href={`mailto:${siteConfig.email}`}
+                  className="flex items-center gap-3 text-white/50 hover:text-white text-sm transition-colors"
+                >
+                  <span className="text-blue-400">✉️</span>
+                  <span dir="ltr">{siteConfig.email}</span>
+                </a>
+              </li>
               <li className="flex items-center gap-3 text-white/50 text-sm">
                 <span>📍</span>
                 <span>{siteConfig.address}</span>
